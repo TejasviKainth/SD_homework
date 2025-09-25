@@ -1,0 +1,9 @@
+[
+  {"id":1, "name":"Veggie Burger", "price":120, "rating":4.4, "category":"Burgers", "tags":["veg","cheese","grill"], "img":"assets/burger.png"},
+  {"id":2, "name":"Margherita Pizza", "price":260, "rating":4.6, "category":"Pizza", "tags":["veg","cheese","classic"], "img":"assets/pizza.png"},
+  {"id":3, "name":"Chicken Tikka Roll", "price":180, "rating":4.3, "category":"Rolls", "tags":["non-veg","spicy"], "img":"assets/roll.png"},
+  {"id":4, "name":"Pasta Alfredo", "price":230, "rating":4.2, "category":"Pasta", "tags":["cream","cheese"], "img":"assets/pasta.png"},
+  {"id":5, "name":"Masala Dosa", "price":140, "rating":4.5, "category":"South Indian", "tags":["veg","crispy"], "img":"assets/dosa.png"},
+  {"id":6, "name":"Paneer Makhani Bowl", "price":240, "rating":4.1, "category":"Bowls", "tags":["veg","rich"], "img":"assets/paneer.png"},
+  {"id":7, "name":"Falooda", "price":120, "rating":4.0, "category":"Dessert", "tags":["sweet","ice"], "img":"assets/dessert.png"}
+]
